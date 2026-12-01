@@ -1,0 +1,17 @@
+# Python env and caches
+.venv/
+__pycache__/
+*.py[cod]
+# Runtime logs and state
+logs/
+state.json
+watcher.pid
+*.log
+*.err
+*.out
+# Secrets — never commit
+.env
+*.key
+*.pem
+# OS
+.DS_Store
